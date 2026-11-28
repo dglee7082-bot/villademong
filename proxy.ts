@@ -11,6 +11,9 @@ export function proxy(request: NextRequest) {
     pathname === '/' ||
     pathname === '/banquet' ||
     pathname.startsWith('/banquet/') ||
+    pathname === '/corporate' ||
+    pathname.startsWith('/corporate/') ||
+    pathname === '/api/corporate-inquiry' ||
     pathname.startsWith('/_next/') ||
     isAsset
   ) {
