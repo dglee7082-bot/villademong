@@ -64,7 +64,9 @@ export default function CorporatePage() {
     <main className={styles.main}>
       {/* ── Header ───────────────────────────── */}
       <header className={styles.header}>
-        <Link href="/corporate" className={styles.logo}>VILLA <span>de</span> MONG</Link>
+        <Link href="/corporate" className={styles.logo}>
+          <Image src="/logo-dark.png" alt="빌라드몽 Villa de Mong" width={170} height={27} priority className={styles.logoImg} />
+        </Link>
         <nav className={styles.nav}>
           <a href="#compare">WHY VDM</a>
           <a href="#spaces">SPACE</a>
@@ -201,7 +203,7 @@ export default function CorporatePage() {
 
       {/* ── Footer ───────────────────────────── */}
       <footer className={styles.footer}>
-        <div className={styles.logo}>VILLA <span>de</span> MONG</div>
+        <Image src="/logo-light.png" alt="빌라드몽 Villa de Mong" width={170} height={27} className={styles.footerLogo} />
         <p>기업 행사 · 송년회 · 시상식 · 워크숍 · 브랜드 이벤트</p>
         <p className={styles.footerContact}>경기도 성남시 분당구 석운로 181 · 031-708-0181 · wedding@villademong.com</p>
         <small>© 2026 Villa de Mong (주)빌라드몽. All Rights Reserved.</small>

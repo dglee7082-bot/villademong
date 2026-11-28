@@ -52,14 +52,8 @@
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--vdm-ivory-dark);
 }
-.logo {
-  font-family: var(--vdm-serif);
-  font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: 0.04em;
-  color: var(--vdm-charcoal);
-}
-.logo span { color: var(--vdm-mint-dark); font-style: italic; }
+.logo { display: inline-flex; align-items: center; }
+.logoImg { height: auto; width: 170px; }
 .nav { display: flex; gap: 2rem; font-size: 0.78rem; letter-spacing: 0.12em; }
 .nav a { color: var(--vdm-charcoal-mid); }
 .nav a:hover { color: var(--vdm-mint-dark); }
@@ -268,7 +262,7 @@
 
 /* ── Footer ───────────────────────────────── */
 .footer { padding: 3.5rem clamp(1.25rem, 6vw, 5rem); background: var(--vdm-charcoal); color: rgba(255,255,255,0.6); text-align: center; }
-.footer .logo { color: #fff; justify-content: center; display: inline-flex; margin-bottom: 0.75rem; }
+.footerLogo { width: 170px; height: auto; margin-bottom: 0.75rem; }
 .footer p { font-size: 0.85rem; margin-bottom: 0.4rem; }
 .footerContact { font-size: 0.78rem; opacity: 0.7; }
 .footer small { display: block; margin-top: 1.25rem; font-size: 0.72rem; opacity: 0.5; }
@@ -294,6 +288,7 @@
 @media (max-width: 560px) {
   .formRow { grid-template-columns: 1fr; }
   .header { padding: 0.9rem 1.1rem; }
+  .logoImg { width: 130px; }
   .headerCta span { display: none; }
   .galleryGrid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
   .lightboxPrev, .lightboxNext { width: 36px; height: 36px; }
