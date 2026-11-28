@@ -10,9 +10,14 @@ export const metadata: Metadata = {
   description: '송년회, 시상식, 워크숍, 브랜드 행사까지. 빌라드몽에서 품격 있는 기업 행사를 준비하세요.',
 }
 
+const tickerItems = [
+  '송년회', '시상식', '워크숍', '세미나', '브랜드 론칭', '네트워킹', '임원 만찬', '창립기념일',
+]
+
 const compare = [
   {
     title: '그 동안의 연회장',
+    tag: '기존',
     items: [
       '창문 없는 폐쇄형 홀, 어디서든 비슷한 분위기',
       '다른 행사와 같은 날 겹쳐 동선이 분주함',
@@ -21,6 +26,7 @@ const compare = [
   },
   {
     title: '빌라드몽',
+    tag: '추천',
     items: [
       '자연광이 드는 하우스 홀과 사계절 정원',
       '전담 플래너가 처음부터 끝까지 한 번에 진행',
@@ -35,7 +41,7 @@ const includes = [
   { icon: '🌸', title: '플로럴 데코레이션', desc: '행사 컨셉에 맞춘 생화 장식과 테이블 세팅' },
   { icon: '📸', title: '사진·영상 촬영', desc: '연계 스튜디오를 통한 현장 기록 패키지' },
   { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 100대 가능' },
-  { icon: '👩‍💼', title: '전담 이벤트 플래너', desc: '문의부터 행사 당일까지 1:1 맞춤 진행' },
+  { icon: '👩‍💼', title: '전담 플래너', desc: '문의부터 행사 당일까지 1:1 맞춤 진행' },
 ]
 
 const eventTypes = [
@@ -82,7 +88,7 @@ export default function CorporatePage() {
         <div className={styles.heroShade} />
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>CORPORATE EVENTS AT VILLA de MONG</p>
-          <h1>기업 행사를 위한<br /><i>프라이빗 베뉴</i></h1>
+          <h1>기업 행사를 위한<br /><mark className={styles.highlight}>프라이빗 베뉴</mark></h1>
           <p className={styles.heroSub}>송년회부터 시상식, 브랜드 행사까지<br />빌라드몽에서 품격 있게 준비하세요</p>
           <a href="#inquiry" className={styles.heroCtaBtn}>상담 신청하기 <span>↗</span></a>
         </div>
@@ -93,13 +99,25 @@ export default function CorporatePage() {
         </div>
       </section>
 
+      {/* ── Ticker ───────────────────────────── */}
+      <div className={styles.ticker} aria-hidden="true">
+        <div className={styles.tickerTrack}>
+          {[...tickerItems, ...tickerItems].map((t, i) => (
+            <span key={i} className={styles.tickerItem}>
+              <span className={styles.tickerStar}>★</span>{t}
+            </span>
+          ))}
+        </div>
+      </div>
+
       {/* ── Compare ──────────────────────────── */}
       <section className={styles.compare} id="compare">
         <div className={styles.sectionKicker}>REAL TALK</div>
-        <h2 className={styles.sectionTitle}>올해도 어디서나 똑같은<br />연회장이신가요?</h2>
+        <h2 className={styles.sectionTitle}>올해도 어디서나 똑같은<br /><mark className={styles.highlight}>연회장</mark>이신가요?</h2>
         <div className={styles.compareGrid}>
           {compare.map((col, i) => (
-            <div key={col.title} className={`${styles.compareCard} ${i === 1 ? styles.compareCardHighlight : ''}`}>
+            <div key={col.title} className={`${styles.compareCard} ${i === 1 ? styles.compareCardHighlight : styles.compareCardMuted}`}>
+              <span className={`${styles.cardTag} ${i === 1 ? styles.cardTagCoral : styles.cardTagMuted}`}>{col.tag}</span>
               <h3>{col.title}</h3>
               <ul>
                 {col.items.map(item => (
@@ -117,23 +135,42 @@ export default function CorporatePage() {
       <section className={styles.story} id="spaces">
         <div className={styles.storyGrid}>
           <div>
-            <div className={styles.sectionKicker}>THE HOUSE</div>
-            <h2 className={styles.sectionTitle}>정원에서 시작해<br /><i>하우스 홀</i>에서 완성되는 하루</h2>
+            <div className={styles.sectionKickerOnDark}>THE HOUSE</div>
+            <h2 className={styles.sectionTitleOnDark}>정원에서 시작해<br /><mark className={styles.highlight}>하우스 홀</mark>에서 완성되는 하루</h2>
             <p>빌라드몽은 자연광이 드는 하우스 홀과 사계절 정원을 함께 사용할 수 있는 기업 행사 베뉴입니다.</p>
             <p>행사 목적과 분위기에 맞춰 공간 구성을 세심하게 제안합니다.</p>
-            <a href="#gallery" className={styles.textLink}>사진 전체보기 <span>↗</span></a>
+            <a href="#gallery" className={styles.textLinkOnDark}>사진 전체보기 <span>↗</span></a>
           </div>
-          <div className={styles.storyImage}>
-            <Image src="/images/corporate-dinner-crop.jpg" alt="빌라드몽 기업 디너 공간" fill style={{ objectFit: 'cover' }} />
+          <div className={styles.storyCollage}>
+            <div className={styles.storyImageMain}>
+              <Image src="/images/corporate-dinner-crop.jpg" alt="빌라드몽 기업 디너 공간" fill style={{ objectFit: 'cover' }} />
+              <span className={styles.imgTag}>하우스 홀</span>
+            </div>
+            <div className={styles.storyImageSub}>
+              <Image src="/images/hero-outdoor.jpg" alt="빌라드몽 야외 정원" fill style={{ objectFit: 'cover' }} />
+              <span className={styles.imgTag}>사계절 정원</span>
+            </div>
           </div>
         </div>
       </section>
 
       {/* ── Included ─────────────────────────── */}
       <section className={styles.included}>
-        <div className={styles.sectionKicker} style={{ color: 'var(--vdm-mint-light)' }}>ALL INCLUDED</div>
-        <h2 className={styles.sectionTitle} style={{ color: '#fff' }}>담당자님은<br /><i>날짜만 정하세요</i></h2>
-        <p className={styles.includedNote}>최대 300명까지 진행 가능하며, 정확한 견적은 인원과 일정에 맞춰 상담을 통해 안내드립니다.</p>
+        <div className={styles.sectionKicker}>ALL INCLUDED</div>
+        <h2 className={styles.sectionTitle}>담당자님은<br /><mark className={styles.highlight}>날짜만 정하세요</mark></h2>
+        <p className={styles.includedNote}>정확한 견적은 인원과 일정에 맞춰 상담을 통해 안내드립니다.</p>
+
+        <div className={styles.statGrid}>
+          <div className={styles.statCardCoral}>
+            <strong>최대 300명</strong>
+            <span>정원 + 하우스 홀, 인원에 맞춰 공간을 배정합니다.</span>
+          </div>
+          <div className={styles.statCardMint}>
+            <strong>전담 플래너 1:1</strong>
+            <span>문의부터 행사 당일까지, 담당 플래너가 처음부터 끝까지 함께합니다.</span>
+          </div>
+        </div>
+
         <div className={styles.includesGrid}>
           {includes.map(item => (
             <div key={item.title} className={styles.includeCard}>
@@ -142,6 +179,17 @@ export default function CorporatePage() {
               <p>{item.desc}</p>
             </div>
           ))}
+        </div>
+
+        <div className={styles.lowerStats}>
+          <div className={styles.locationCard}>
+            <strong>경기도 성남시 분당구</strong>
+            <span>석운로 181 · 우천 시 실내 전환 가능</span>
+          </div>
+          <div className={styles.stickyNote}>
+            옵션 추가 가능
+            <small>플로럴·촬영 등 맞춤 구성</small>
+          </div>
         </div>
       </section>
 
@@ -160,7 +208,7 @@ export default function CorporatePage() {
               <Image src={e.img} alt={e.title} fill style={{ objectFit: 'cover' }} />
               <div className={styles.eventCardShade} />
               <div className={styles.eventCardContent}>
-                <span>{e.tag}</span>
+                <span className={i % 2 === 0 ? styles.eventTagCoral : styles.eventTagMint}>{e.tag}</span>
                 <h3>{e.title}</h3>
                 <p>{e.desc}</p>
                 <b>0{i + 1}</b>
@@ -172,8 +220,9 @@ export default function CorporatePage() {
 
       {/* ── Visit prompt ─────────────────────── */}
       <section className={styles.visit}>
-        <p>직접 방문해보시면 공간의 분위기를 더 잘 느끼실 수 있습니다.<br />현장 방문 상담도 언제든 가능합니다.</p>
-        <a href="#inquiry" className={styles.btnOutlineLight}>방문 상담 신청하기 <span>↗</span></a>
+        <h2>꼭 <mark className={styles.highlightOnCoral}>현장 방문</mark>해보세요.</h2>
+        <p>직접 보시면 공간의 분위기를 더 잘 느끼실 수 있습니다.</p>
+        <a href="#inquiry" className={styles.btnNeubrutal}>방문 상담 신청하기 <span>↗</span></a>
       </section>
 
       {/* ── Gallery ──────────────────────────── */}
@@ -188,7 +237,7 @@ export default function CorporatePage() {
         <div className={styles.inquiryInner}>
           <div className={styles.inquiryIntro}>
             <div className={styles.sectionKicker}>PLAN YOUR EVENT</div>
-            <h2 className={styles.sectionTitle}>행사 날짜부터<br /><i>지금 문의하세요</i></h2>
+            <h2 className={styles.sectionTitle}>행사 날짜부터<br /><mark className={styles.highlight}>지금 문의하세요</mark></h2>
             <p>회사명, 행사 유형, 예상 인원을 남겨주시면<br />담당 매니저가 가능 일정과 맞춤 견적을 안내드립니다.</p>
             <div className={styles.inquiryContacts}>
               <a href="tel:031-708-0181">📞 031-708-0181</a>
