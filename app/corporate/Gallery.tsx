@@ -3,11 +3,15 @@ import { useState } from 'react'
 import Image from 'next/image'
 import styles from './page.module.css'
 
-type GalleryImage = { src: string; alt: string; tag: string }
+type GalleryImage = { src: string; alt: string }
 
 const images: GalleryImage[] = [
-  { src: '/images/about-building.jpg',        alt: '빌라드몽 건물 외관',   tag: '건물 외관' },
-  { src: '/images/corporate-dinner-crop.jpg', alt: '빌라드몽 연회장 내부', tag: '연회장' },
+  { src: '/images/about-building.jpg',          alt: '빌라드몽 건물 외관' },
+  { src: '/images/corporate-dinner-crop.jpg',   alt: '빌라드몽 연회장 내부' },
+  { src: '/images/corporate-banquet-table.jpg', alt: '빌라드몽 연회 테이블 세팅' },
+  { src: '/images/corporate-lobby.jpg',         alt: '빌라드몽 로비 공간' },
+  { src: '/images/corporate-dessert-table.jpg', alt: '빌라드몽 디저트 테이블' },
+  { src: '/images/corporate-champagne-tower.jpg', alt: '빌라드몽 샴페인 타워' },
 ]
 
 export default function Gallery() {
@@ -29,7 +33,6 @@ export default function Gallery() {
             aria-label={`${img.alt} 확대보기`}
           >
             <Image src={img.src} alt={img.alt} fill style={{ objectFit: 'cover' }} />
-            <span className={styles.imgTag}>{img.tag}</span>
           </button>
         ))}
       </div>
