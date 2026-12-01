@@ -151,7 +151,6 @@ export default function CorporatePage() {
       <section className={styles.included}>
         <div className={styles.sectionKicker}>ALL-IN-ONE</div>
         <h2 className={styles.sectionTitle}>복잡한 준비는 저희가,<br /><mark className={styles.highlight}>행사 날짜만</mark> 알려주세요</h2>
-        <p className={styles.includedNote}>정확한 견적은 인원과 일정에 맞춰 상담을 통해 안내드립니다.</p>
 
         <div className={styles.statGrid}>
           <div className={styles.statCardCoral}>
@@ -159,10 +158,11 @@ export default function CorporatePage() {
             <span>정원 + 하우스 홀, 인원에 맞춰 공간을 배정합니다.</span>
           </div>
           <div className={styles.statCardMint}>
-            <strong>올인원 패키지</strong>
+            <strong>1인 기준 7만원대~</strong>
             <span>케이터링·음향·조명·플로럴·주차까지 한 번에 준비합니다.</span>
           </div>
         </div>
+        <p className={styles.includedNote}>정확한 견적은 행사 규모와 성격에 맞춰 안내드립니다.</p>
 
         <div className={styles.includesGrid}>
           {includes.map(item => (
