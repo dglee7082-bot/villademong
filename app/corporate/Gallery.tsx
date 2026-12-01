@@ -12,6 +12,9 @@ const images: GalleryImage[] = [
   { src: '/images/corporate-lobby.jpg',         alt: '빌라드몽 로비 공간' },
   { src: '/images/corporate-dessert-table.jpg', alt: '빌라드몽 디저트 테이블' },
   { src: '/images/corporate-champagne-tower.jpg', alt: '빌라드몽 샴페인 타워' },
+  { src: '/images/corporate-table-overhead.jpg', alt: '빌라드몽 테이블 전체 세팅' },
+  { src: '/images/corporate-canape-detail.jpg',  alt: '빌라드몽 핑거푸드와 디저트' },
+  { src: '/images/corporate-table-garden.jpg',   alt: '정원이 보이는 빌라드몽 테이블 세팅' },
 ]
 
 export default function Gallery() {

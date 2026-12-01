@@ -220,8 +220,6 @@ export default function CorporatePage() {
 
       {/* ── Gallery ──────────────────────────── */}
       <section className={styles.galleryWrap} id="gallery">
-        <div className={styles.sectionKicker}>THE DETAILS MATTER</div>
-        <h2 className={styles.sectionTitle}>공간의 디테일을<br />사진으로 확인하세요</h2>
         <Gallery />
       </section>
 
