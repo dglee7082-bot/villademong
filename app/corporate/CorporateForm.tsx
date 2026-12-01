@@ -133,7 +133,8 @@ export default function CorporateForm() {
 
       <div className={styles.formGroup}>
         <label htmlFor="date">희망 날짜</label>
-        <input id="date" name="date" type="date" value={form.date} onChange={handleChange} />
+        <input id="date" name="date" type="text" value={form.date} onChange={handleChange}
+          placeholder="예: 5월 20일 오후 6시 또는 5월 중 평일" />
       </div>
 
       <div className={styles.formGroup}>
