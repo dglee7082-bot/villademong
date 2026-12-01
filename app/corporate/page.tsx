@@ -37,7 +37,7 @@ const compare = [
 ]
 
 const includes = [
-      { icon: '🍽️', title: '케이터링', price: '(1인 80,000원~)', desc: '한식·양식·뷔페 등 행사 성격에 맞춘 메뉴 구성' },
+  { icon: '🍽️', title: '케이터링', price: '(1인 80,000원~)', desc: '한식·양식·뷔페 등 행사 성격에 맞춘 메뉴 구성' },
   { icon: '🎤', title: '음향·조명·빔', desc: '발표, 시상식, 공연까지 가능한 AV 인프라' },
   { icon: '🌸', title: '플로럴 데코레이션', desc: '행사 컨셉에 맞춘 생화 장식과 테이블 세팅' },
   { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 130대 가능' },
@@ -162,16 +162,14 @@ export default function CorporatePage() {
             <span>케이터링·음향·조명·플로럴·주차까지 한 번에 준비합니다.</span>
           </div>
         </div>
-        <p className={styles.includedNote}>정확한 견적은 행사 규모와 성격에 맞춰 안내드립니다.</p>
-
         <div className={styles.includesGrid}>
           {includes.map(item => (
             <div key={item.title} className={styles.includeCard}>
               <span className={styles.includeIcon}>{item.icon}</span>
-                  <h3>
-                    {item.title}
-                    {item.price && <small className={styles.includePrice}>{item.price}</small>}
-                  </h3>
+              <h3>
+                {item.title}
+                {item.price && <small className={styles.includePrice}>{item.price}</small>}
+              </h3>
               <p>{item.desc}</p>
             </div>
           ))}
