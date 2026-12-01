@@ -129,8 +129,8 @@ export default function CorporatePage() {
       <section className={styles.story} id="spaces">
         <div className={styles.storyGrid}>
           <div>
-            <div className={styles.sectionKickerOnDark}>THE HOUSE</div>
-            <h2 className={styles.sectionTitleOnDark}>정원에서 시작해<br /><mark className={styles.highlight}>하우스 홀</mark>에서 완성되는 하루</h2>
+            <div className={styles.sectionKickerOnDark}>OUR SPACE</div>
+            <h2 className={styles.sectionTitleOnDark}>널찍한 정원과<br />아늑한 <mark className={styles.highlight}>하우스 홀</mark>까지</h2>
             <p>빌라드몽은 자연광이 드는 하우스 홀과 사계절 정원을 함께 사용할 수 있는 기업 행사 베뉴입니다.</p>
             <p>행사 목적과 분위기에 맞춰 공간 구성을 세심하게 제안합니다.</p>
             <a href="#gallery" className={styles.textLinkOnDark}>사진 전체보기 <span>↗</span></a>
