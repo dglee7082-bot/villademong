@@ -128,10 +128,10 @@ export default function CorporatePage() {
       <section className={styles.story} id="spaces">
         <div className={styles.storyGrid}>
           <div>
-            <div className={styles.sectionKickerOnDark}>OUR SPACE</div>
-            <h2 className={styles.sectionTitleOnDark}>널찍한 정원과<br />아늑한 <mark className={styles.highlight}>하우스 홀</mark>까지</h2>
-            <p>빌라드몽은 자연광이 드는 하우스 홀과 사계절 정원을 함께 사용할 수 있는 기업 행사 베뉴입니다.</p>
-            <p>행사 목적과 분위기에 맞춰 공간 구성을 세심하게 제안합니다.</p>
+            <div className={styles.sectionKickerOnDark}>ONE VENUE · ONE EVENT</div>
+            <h2 className={styles.sectionTitleOnDark}>넓은 정원과 단독 건물,<br /><mark className={styles.highlight}>하루 한 팀만을 위한 프라이빗 대관</mark></h2>
+            <p>빌라드몽은 넓은 정원과 단독 건물 전체를 하루 한 팀만 단독으로 사용하는 기업 행사 베뉴입니다.</p>
+            <p>행사의 목적과 분위기에 맞춰 공간 전체를 프라이빗하게 구성할 수 있습니다.</p>
             <a href="#gallery" className={styles.textLinkOnDark}>사진 전체보기 <span>↗</span></a>
           </div>
           <div className={styles.storyCollage}>
