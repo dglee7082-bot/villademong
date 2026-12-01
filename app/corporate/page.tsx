@@ -150,8 +150,8 @@ export default function CorporatePage() {
 
       {/* ── Included ─────────────────────────── */}
       <section className={styles.included}>
-        <div className={styles.sectionKicker}>ALL INCLUDED</div>
-        <h2 className={styles.sectionTitle}>담당자님은<br /><mark className={styles.highlight}>날짜만 정하세요</mark></h2>
+        <div className={styles.sectionKicker}>ALL-IN-ONE</div>
+        <h2 className={styles.sectionTitle}>복잡한 준비는 저희가,<br /><mark className={styles.highlight}>행사 날짜만</mark> 알려주세요</h2>
         <p className={styles.includedNote}>정확한 견적은 인원과 일정에 맞춰 상담을 통해 안내드립니다.</p>
 
         <div className={styles.statGrid}>
