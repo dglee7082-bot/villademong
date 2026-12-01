@@ -40,8 +40,7 @@ const includes = [
   { icon: '🍽️', title: '케이터링', desc: '한식·양식·뷔페 등 행사 성격에 맞춘 메뉴 구성' },
   { icon: '🎤', title: '음향·조명·빔', desc: '발표, 시상식, 공연까지 가능한 AV 인프라' },
   { icon: '🌸', title: '플로럴 데코레이션', desc: '행사 컨셉에 맞춘 생화 장식과 테이블 세팅' },
-  { icon: '📸', title: '사진·영상 촬영', desc: '연계 스튜디오를 통한 현장 기록 패키지' },
-  { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 100대 가능' },
+  { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 130대 가능' },
 ]
 
 const eventTypes = [
@@ -89,7 +88,7 @@ export default function CorporatePage() {
         <div className={styles.heroMeta}>
           <span>경기도 성남시 분당구</span>
           <span className={styles.heroRule} />
-          <span>최대 300명 · 1:1 상담</span>
+          <span>70~300명 · 1:1 상담</span>
         </div>
       </section>
 
@@ -156,7 +155,7 @@ export default function CorporatePage() {
 
         <div className={styles.statGrid}>
           <div className={styles.statCardCoral}>
-            <strong>최대 300명</strong>
+            <strong>70~300명</strong>
             <span>정원 + 하우스 홀, 인원에 맞춰 공간을 배정합니다.</span>
           </div>
           <div className={styles.statCardMint}>
@@ -178,7 +177,7 @@ export default function CorporatePage() {
         <div className={styles.lowerStats}>
           <div className={styles.locationCard}>
             <strong>경기도 성남시 분당구</strong>
-            <span>석운로 181 · 우천 시 실내 전환 가능</span>
+            <span>석운로 181</span>
           </div>
           <div className={styles.stickyNote}>
             옵션 추가 가능
