@@ -295,7 +295,8 @@
   border: var(--vdm-border); box-shadow: var(--vdm-shadow-sm);
 }
 .includeIcon { font-size: 1.7rem; display: block; margin-bottom: 0.9rem; }
-.includeCard h3 { font-family: var(--vdm-sans); font-weight: 800; font-size: 1rem; margin-bottom: 0.4rem; }
+.includeCard h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.35rem; font-family: var(--vdm-sans); font-weight: 800; font-size: 1rem; margin-bottom: 0.4rem; }
+.includePrice { color: var(--vdm-mint); font-size: 0.72rem; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
 .includeCard p { font-size: 0.82rem; color: var(--vdm-ink); opacity: 0.65; line-height: 1.6; font-weight: 500; }
 
 .lowerStats {
