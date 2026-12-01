@@ -365,20 +365,14 @@
 
 /* ── Gallery ──────────────────────────────── */
 .galleryWrap { padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 6vw, 5rem); text-align: center; }
-.galleryTabs { display: flex; justify-content: center; gap: 0.6rem; margin: 2.5rem 0 2rem; flex-wrap: wrap; }
-.galleryTab {
-  padding: 0.5rem 1.2rem; border-radius: 999px; border: 2px solid var(--vdm-ink);
-  background: var(--vdm-white); color: var(--vdm-ink); font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: all 0.15s;
-}
-.galleryTabActive { background: var(--vdm-coral); }
 .galleryGrid {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem;
-  max-width: 1080px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem;
+  max-width: 820px; margin: 2.5rem auto 0;
 }
 .galleryThumb {
-  position: relative; aspect-ratio: 1; border-radius: 14px; overflow: hidden;
+  position: relative; aspect-ratio: 4/3; border-radius: 16px; overflow: hidden;
   border: 2.5px solid var(--vdm-ink); padding: 0; cursor: pointer;
-  box-shadow: 4px 4px 0 var(--vdm-ink); transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: var(--vdm-shadow-sm); transition: transform 0.15s, box-shadow 0.15s;
 }
 .galleryThumb:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--vdm-ink); }
 
@@ -471,7 +465,6 @@
 /* ── Responsive ───────────────────────────── */
 @media (max-width: 900px) {
   .compareGrid, .includesGrid, .eventGrid, .storyGrid, .inquiryInner, .statGrid, .lowerStats { grid-template-columns: 1fr; }
-  .galleryGrid { grid-template-columns: repeat(2, 1fr); }
   .eventCardContent b { display: none; }
   .storyCollage { grid-template-columns: 1fr 1fr; }
   .storyImageMain, .storyImageSub { aspect-ratio: 1; }
@@ -484,7 +477,7 @@
   .header { padding: 0.9rem 1.1rem; }
   .logoImg { width: 130px; }
   .shareBtn, .phoneBtn { padding: 0.5rem 0.9rem; font-size: 0.74rem; }
-  .galleryGrid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+  .galleryGrid { gap: 0.6rem; }
   .lightboxPrev, .lightboxNext { width: 36px; height: 36px; }
   .includesGrid { grid-template-columns: 1fr 1fr; }
 }

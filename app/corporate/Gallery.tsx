@@ -6,46 +6,21 @@ import styles from './page.module.css'
 type GalleryImage = { src: string; alt: string; tag: string }
 
 const images: GalleryImage[] = [
-  { src: '/images/corporate-hero.jpg',       alt: '빌라드몽 연회장 전경',   tag: '연회장' },
-  { src: '/images/banquet-corporate.jpg',    alt: '기업 행사장 세팅',       tag: '연회장' },
-  { src: '/images/corporate-dinner.jpg',     alt: '기업 디너 테이블 세팅',  tag: '연회장' },
-  { src: '/images/corporate-dinner-crop.jpg',alt: '기업 디너 공간',        tag: '연회장' },
-  { src: '/images/gallery-banquet.jpg',      alt: '연회홀 내부',           tag: '연회장' },
-  { src: '/images/hero-outdoor.jpg',         alt: '야외 정원',             tag: '정원' },
-  { src: '/images/about-building.jpg',       alt: '빌라드몽 건물 전경',     tag: '정원' },
-  { src: '/images/banquet-70-80.jpg',        alt: '송년회 연출 사례',      tag: '행사 장면' },
-  { src: '/images/banquet-party.jpg',        alt: '기업 파티 연출 사례',    tag: '행사 장면' },
+  { src: '/images/about-building.jpg',        alt: '빌라드몽 건물 외관',   tag: '건물 외관' },
+  { src: '/images/corporate-dinner-crop.jpg', alt: '빌라드몽 연회장 내부', tag: '연회장' },
 ]
 
-const tabs = ['전체', '연회장', '정원', '행사 장면']
-
 export default function Gallery() {
-  const [active, setActive] = useState('전체')
   const [openIdx, setOpenIdx] = useState<number | null>(null)
 
-  const filtered = active === '전체' ? images : images.filter(img => img.tag === active)
-
   const close = () => setOpenIdx(null)
-  const prev = () => setOpenIdx(i => (i === null ? null : (i - 1 + filtered.length) % filtered.length))
-  const next = () => setOpenIdx(i => (i === null ? null : (i + 1) % filtered.length))
+  const prev = () => setOpenIdx(i => (i === null ? null : (i - 1 + images.length) % images.length))
+  const next = () => setOpenIdx(i => (i === null ? null : (i + 1) % images.length))
 
   return (
     <>
-      <div className={styles.galleryTabs}>
-        {tabs.map(tab => (
-          <button
-            key={tab}
-            className={`${styles.galleryTab} ${active === tab ? styles.galleryTabActive : ''}`}
-            onClick={() => setActive(tab)}
-            type="button"
-          >
-            {tab}
-          </button>
-        ))}
-      </div>
-
       <div className={styles.galleryGrid}>
-        {filtered.map((img, i) => (
+        {images.map((img, i) => (
           <button
             key={img.src}
             className={styles.galleryThumb}
@@ -54,6 +29,7 @@ export default function Gallery() {
             aria-label={`${img.alt} 확대보기`}
           >
             <Image src={img.src} alt={img.alt} fill style={{ objectFit: 'cover' }} />
+            <span className={styles.imgTag}>{img.tag}</span>
           </button>
         ))}
       </div>
@@ -68,8 +44,8 @@ export default function Gallery() {
           >‹</button>
           <div className={styles.lightboxImageWrap} onClick={(e) => e.stopPropagation()}>
             <Image
-              src={filtered[openIdx].src}
-              alt={filtered[openIdx].alt}
+              src={images[openIdx].src}
+              alt={images[openIdx].alt}
               fill
               style={{ objectFit: 'contain' }}
             />
