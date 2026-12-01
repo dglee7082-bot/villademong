@@ -136,7 +136,16 @@ export default function CorporatePage() {
           </div>
           <div className={styles.storyCollage}>
             <div className={styles.storyImageMain}>
-              <Image src="/images/corporate-dinner-crop.jpg" alt="빌라드몽 기업 디너 공간" fill style={{ objectFit: 'cover' }} />
+              <video
+                className={styles.storyVideo}
+                src="/videos/corporate-venue-drone.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="빌라드몽 하우스 홀과 정원을 담은 드론 영상"
+              />
               <span className={styles.imgTag}>하우스 홀</span>
             </div>
             <div className={styles.storyImageSub}>

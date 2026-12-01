@@ -259,6 +259,7 @@
 }
 .storyImageMain { aspect-ratio: 3/4; }
 .storyImageSub { aspect-ratio: 3/4; }
+.storyVideo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .imgTag {
   position: absolute; left: 0.9rem; bottom: 0.9rem; z-index: 2;
   background: var(--vdm-mint); color: #fff;
@@ -270,7 +271,7 @@
 .included { padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 6vw, 5rem); text-align: center; }
 .statGrid {
   display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
-  max-width: 1080px; margin: 0 auto 1.5rem;
+  max-width: 1080px; margin: 2.25rem auto 1.5rem;
 }
 .statCardCoral, .statCardMint {
   text-align: left; padding: 2rem 2.25rem; border-radius: 20px;
