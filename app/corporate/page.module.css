@@ -298,7 +298,7 @@
 .includeCard p { font-size: 0.82rem; color: var(--vdm-ink); opacity: 0.65; line-height: 1.6; font-weight: 500; }
 
 .lowerStats {
-  display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.25rem;
+  display: grid; grid-template-columns: 1fr; gap: 1.25rem;
   max-width: 1080px; margin: 0 auto;
 }
 .locationCard {
@@ -309,16 +309,6 @@
 }
 .locationCard strong { font-family: var(--vdm-serif); font-weight: 800; letter-spacing: -0.01em; font-size: 1.3rem; }
 .locationCard span { font-size: 0.85rem; color: rgba(255,255,255,0.7); font-weight: 500; }
-.stickyNote {
-  display: flex; flex-direction: column; justify-content: center; gap: 0.35rem;
-  padding: 1.5rem 1.75rem; border-radius: 16px;
-  background: var(--vdm-mint-light); color: #fff;
-  border: var(--vdm-border); box-shadow: var(--vdm-shadow-sm);
-  font-weight: 800; font-size: 0.95rem;
-  transform: rotate(2deg);
-}
-.stickyNote small { font-weight: 600; font-size: 0.76rem; opacity: 0.85; }
-
 /* ── Event types ──────────────────────────── */
 .events { padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 6vw, 5rem); }
 .sectionHead { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; max-width: 1180px; margin: 0 auto 3rem; flex-wrap: wrap; }
@@ -470,7 +460,6 @@
   .storyImageMain, .storyImageSub { aspect-ratio: 1; }
   .inquiryFormWrap { order: -1; }
   .compareCardMuted, .compareCardHighlight { transform: none; }
-  .stickyNote { transform: none; }
 }
 @media (max-width: 560px) {
   .formRow { grid-template-columns: 1fr; }

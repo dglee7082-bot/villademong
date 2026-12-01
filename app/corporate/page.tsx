@@ -39,7 +39,7 @@ const compare = [
 const includes = [
   { icon: '🍽️', title: '케이터링', price: '(1인 80,000원~)', desc: '한식·양식·뷔페 등 행사 성격에 맞춘 메뉴 구성' },
   { icon: '🎤', title: '음향·조명·빔', desc: '발표, 시상식, 공연까지 가능한 AV 인프라' },
-  { icon: '🌸', title: '플로럴 데코레이션', desc: '행사 컨셉에 맞춘 생화 장식과 테이블 세팅' },
+  { icon: '🌸', title: '옵션 추가 가능', desc: '플로럴·촬영 등 맞춤 구성' },
   { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 130대 가능' },
 ]
 
@@ -179,10 +179,6 @@ export default function CorporatePage() {
           <div className={styles.locationCard}>
             <strong>경기도 성남시 분당구</strong>
             <span>석운로 181</span>
-          </div>
-          <div className={styles.stickyNote}>
-            옵션 추가 가능
-            <small>플로럴·촬영 등 맞춤 구성</small>
           </div>
         </div>
       </section>
