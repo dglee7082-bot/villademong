@@ -30,7 +30,7 @@ const compare = [
     tag: '추천',
     items: [
       '자연광이 드는 하우스 홀과 사계절 정원',
-      '전담 플래너가 처음부터 끝까지 한 번에 진행',
+      '문의부터 행사 당일까지 번거로움 없이 한 번에 진행',
       '케이터링·음향·조명·플로럴·주차까지 올인원',
     ],
   },
@@ -42,7 +42,6 @@ const includes = [
   { icon: '🌸', title: '플로럴 데코레이션', desc: '행사 컨셉에 맞춘 생화 장식과 테이블 세팅' },
   { icon: '📸', title: '사진·영상 촬영', desc: '연계 스튜디오를 통한 현장 기록 패키지' },
   { icon: '🅿️', title: '전용 주차장', desc: '건물 내 무료 주차 100대 가능' },
-  { icon: '👩‍💼', title: '전담 플래너', desc: '문의부터 행사 당일까지 1:1 맞춤 진행' },
 ]
 
 const eventTypes = [
@@ -90,7 +89,7 @@ export default function CorporatePage() {
         <div className={styles.heroMeta}>
           <span>경기도 성남시 분당구</span>
           <span className={styles.heroRule} />
-          <span>최대 300명 · 전담 플래너</span>
+          <span>최대 300명 · 1:1 상담</span>
         </div>
       </section>
 
@@ -161,8 +160,8 @@ export default function CorporatePage() {
             <span>정원 + 하우스 홀, 인원에 맞춰 공간을 배정합니다.</span>
           </div>
           <div className={styles.statCardMint}>
-            <strong>전담 플래너 1:1</strong>
-            <span>문의부터 행사 당일까지, 담당 플래너가 처음부터 끝까지 함께합니다.</span>
+            <strong>올인원 패키지</strong>
+            <span>케이터링·음향·조명·플로럴·주차까지 한 번에 준비합니다.</span>
           </div>
         </div>
 
@@ -233,7 +232,7 @@ export default function CorporatePage() {
           <div className={styles.inquiryIntro}>
             <div className={styles.sectionKicker}>PLAN YOUR EVENT</div>
             <h2 className={styles.sectionTitle}>행사 날짜부터<br /><mark className={styles.highlight}>지금 문의하세요</mark></h2>
-            <p>회사명, 행사 유형, 예상 인원을 남겨주시면<br />담당 매니저가 가능 일정과 맞춤 견적을 안내드립니다.</p>
+            <p>회사명, 행사 유형, 예상 인원을 남겨주시면<br />가능한 일정과 맞춤 견적을 빠르게 안내드립니다.</p>
             <div className={styles.inquiryContacts}>
               <a href="tel:031-708-0181">📞 031-708-0181</a>
               <a href="https://pf.kakao.com/_xoEwmn" target="_blank" rel="noopener noreferrer">💬 카카오톡 상담</a>

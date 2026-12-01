@@ -70,7 +70,7 @@ export default function CorporateForm() {
       <div className={styles.formSuccess}>
         <div className={styles.formSuccessIcon}>✓</div>
         <h3>접수 완료</h3>
-        <p>1~2 영업일 내에 담당 매니저가 입력하신 연락처로 가능 일정과 견적을 안내드립니다.</p>
+        <p>1~2 영업일 내에 입력하신 연락처로 가능 일정과 견적을 안내드립니다.</p>
         <button className={styles.btnOutline} onClick={() => setStatus('idle')}>
           다시 작성하기
         </button>

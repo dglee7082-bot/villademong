@@ -112,7 +112,7 @@ export async function POST(req: NextRequest) {
       </p>
       <p style="font-size:14px;color:#4A5568;line-height:1.8;">
         ${company} 담당자님, 빌라드몽 기업행사 문의를 접수했습니다.<br>
-        담당 매니저가 <strong>1~2 영업일 내</strong>에 입력하신 연락처로 연락드릴 예정입니다.
+        <strong>1~2 영업일 내</strong>에 입력하신 연락처로 연락드릴 예정입니다.
       </p>
       <div style="margin:32px 0;padding:24px;background:#E8F5F2;border-radius:4px;text-align:left;">
         <p style="font-size:12px;color:#7BBFB0;font-weight:600;margin-bottom:8px;">문의 내용 요약</p>
