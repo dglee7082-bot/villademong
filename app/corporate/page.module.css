@@ -17,12 +17,19 @@
   --vdm-shadow-sm:    4px 4px 0 var(--vdm-ink);
 }
 
+:global(html) { scroll-behavior: smooth; }
+
 .main {
   font-family: var(--vdm-sans);
   color: var(--vdm-ink);
   background: var(--vdm-cream);
   line-height: 1.7;
   overflow-x: hidden;
+  padding-bottom: 4.5rem;
+}
+
+.compare, .story, .included, .events, .galleryWrap, .inquiry {
+  scroll-margin-top: 5.5rem;
 }
 
 .main h1, .main h2, .main h3 { font-family: var(--vdm-serif); font-weight: 800; line-height: 1.28; letter-spacing: -0.02em; }
@@ -85,25 +92,54 @@
 }
 .logo { display: inline-flex; align-items: center; }
 .logoImg { height: auto; width: 170px; }
-.nav { display: flex; gap: 2rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; }
-.nav a { color: var(--vdm-ink); }
-.nav a:hover { color: var(--vdm-coral-dark); }
-.headerCta {
+
+.topActions { position: relative; display: flex; align-items: center; gap: 0.6rem; }
+.shareBtn, .phoneBtn {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.6rem 1.3rem;
-  background: var(--vdm-coral);
-  color: var(--vdm-ink);
+  padding: 0.55rem 1.15rem;
+  font-family: var(--vdm-sans);
   font-weight: 800;
-  font-size: 0.82rem;
-  letter-spacing: 0.04em;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
   border-radius: 999px;
   border: 2px solid var(--vdm-ink);
-  box-shadow: 3px 3px 0 var(--vdm-ink);
+  cursor: pointer;
   transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 3px 3px 0 var(--vdm-ink);
 }
-.headerCta:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--vdm-ink); }
+.shareBtn { background: var(--vdm-white); color: var(--vdm-ink); }
+.phoneBtn { background: var(--vdm-coral); color: var(--vdm-ink); }
+.shareBtn:hover, .phoneBtn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--vdm-ink); }
+.toast {
+  position: absolute; top: calc(100% + 0.6rem); right: 0;
+  background: var(--vdm-ink); color: #fff;
+  font-size: 0.78rem; font-weight: 600; white-space: nowrap;
+  padding: 0.5rem 0.9rem; border-radius: 10px;
+  box-shadow: 3px 3px 0 rgba(16,16,16,0.3);
+}
+
+/* ── Sticky bottom CTA bar ─────────────────── */
+.stickyBar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+  display: flex; justify-content: center;
+  padding: 0.9rem 1.25rem;
+  background: var(--vdm-ink);
+  border-top: var(--vdm-border);
+}
+.stickyBarBtn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  width: 100%; max-width: 420px;
+  padding: 0.9rem 1.5rem;
+  background: var(--vdm-coral); color: var(--vdm-ink);
+  font-weight: 800; font-size: 0.92rem;
+  border-radius: 999px;
+  border: 2px solid var(--vdm-ink);
+  box-shadow: 3px 3px 0 rgba(255,255,255,0.25);
+  transition: transform 0.15s;
+}
+.stickyBarBtn:hover { transform: translateY(-2px); }
 
 /* ── Hero ─────────────────────────────────── */
 .hero {
@@ -424,17 +460,16 @@
 
 /* ── Kakao float ──────────────────────────── */
 .kakaoFloat {
-  position: fixed; bottom: 2rem; right: 2rem; width: 56px; height: 56px;
+  position: fixed; bottom: 6rem; right: 1.25rem; width: 56px; height: 56px;
   background: #FEE500; border-radius: 50%; display: flex; align-items: center; justify-content: center;
   border: 2.5px solid var(--vdm-ink);
-  box-shadow: 4px 4px 0 var(--vdm-ink); z-index: 99; transition: transform 0.15s;
+  box-shadow: 4px 4px 0 var(--vdm-ink); z-index: 91; transition: transform 0.15s;
 }
 .kakaoFloat:hover { transform: translate(-2px, -2px); }
 .kakaoFloat svg { width: 28px; height: 28px; }
 
 /* ── Responsive ───────────────────────────── */
 @media (max-width: 900px) {
-  .nav { display: none; }
   .compareGrid, .includesGrid, .eventGrid, .storyGrid, .inquiryInner, .statGrid, .lowerStats { grid-template-columns: 1fr; }
   .galleryGrid { grid-template-columns: repeat(2, 1fr); }
   .eventCardContent b { display: none; }
@@ -448,7 +483,7 @@
   .formRow { grid-template-columns: 1fr; }
   .header { padding: 0.9rem 1.1rem; }
   .logoImg { width: 130px; }
-  .headerCta span { display: none; }
+  .shareBtn, .phoneBtn { padding: 0.5rem 0.9rem; font-size: 0.74rem; }
   .galleryGrid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
   .lightboxPrev, .lightboxNext { width: 36px; height: 36px; }
   .includesGrid { grid-template-columns: 1fr 1fr; }

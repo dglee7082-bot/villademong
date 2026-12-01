@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import CorporateForm from './CorporateForm'
 import Gallery from './Gallery'
+import TopBarActions from './TopBarActions'
 import styles from './page.module.css'
 
 export const metadata: Metadata = {
@@ -73,13 +74,7 @@ export default function CorporatePage() {
         <Link href="/corporate" className={styles.logo}>
           <Image src="/logo-dark.png" alt="빌라드몽 Villa de Mong" width={170} height={27} priority className={styles.logoImg} />
         </Link>
-        <nav className={styles.nav}>
-          <a href="#compare">WHY VDM</a>
-          <a href="#spaces">SPACE</a>
-          <a href="#events">EVENTS</a>
-          <a href="#gallery">GALLERY</a>
-        </nav>
-        <a href="#inquiry" className={styles.headerCta}>상담 신청 <span>↗</span></a>
+        <TopBarActions />
       </header>
 
       {/* ── Hero ─────────────────────────────── */}
@@ -270,6 +265,11 @@ export default function CorporatePage() {
           <path d="M12 3C6.48 3 2 6.69 2 11.25c0 2.88 1.74 5.42 4.38 6.96L5.5 21l3.67-1.93A11.3 11.3 0 0012 19.5c5.52 0 10-3.69 10-8.25S17.52 3 12 3z" />
         </svg>
       </a>
+
+      {/* ── Sticky bottom CTA ─────────────────── */}
+      <div className={styles.stickyBar}>
+        <a href="#inquiry" className={styles.stickyBarBtn}>원하는 날짜 확인하기 <span>→</span></a>
+      </div>
     </main>
   )
 }
