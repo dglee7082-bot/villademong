@@ -270,10 +270,10 @@
 /* ── Included (cream) ─────────────────────── */
 .included { padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 6vw, 5rem); text-align: center; }
 .statGrid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+  display: grid; grid-template-columns: 1fr; gap: 1.5rem;
   max-width: 1080px; margin: 2.25rem auto 1.5rem;
 }
-.statCardCoral, .statCardMint {
+.statCardCoral {
   text-align: left; padding: 2rem 2.25rem; border-radius: 20px;
   border: var(--vdm-border); box-shadow: var(--vdm-shadow);
   display: flex; flex-direction: column; gap: 0.6rem;
@@ -281,9 +281,6 @@
 .statCardCoral { background: var(--vdm-coral); }
 .statCardCoral strong { font-family: var(--vdm-serif); font-weight: 900; letter-spacing: -0.02em; font-size: clamp(1.8rem, 3.2vw, 2.4rem); color: var(--vdm-ink); }
 .statCardCoral span { font-size: 0.88rem; font-weight: 600; color: var(--vdm-ink); opacity: 0.8; }
-.statCardMint { background: var(--vdm-white); }
-.statCardMint strong { font-family: var(--vdm-serif); font-weight: 900; letter-spacing: -0.02em; font-size: clamp(1.4rem, 2.4vw, 1.9rem); color: var(--vdm-mint); }
-.statCardMint span { font-size: 0.88rem; font-weight: 600; color: var(--vdm-ink); opacity: 0.75; }
 
 .includesGrid {
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem;

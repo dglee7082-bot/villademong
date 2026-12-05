@@ -166,10 +166,6 @@ export default function CorporatePage() {
             <strong>70~300명</strong>
             <span>정원 + 하우스 홀, 인원에 맞춰 공간을 배정합니다.</span>
           </div>
-          <div className={styles.statCardMint}>
-            <strong>1인 기준 7만원대~</strong>
-            <span>케이터링·음향·조명·플로럴·주차까지 한 번에 준비합니다.</span>
-          </div>
         </div>
         <div className={styles.includesGrid}>
           {includes.map(item => (
