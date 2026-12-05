@@ -134,23 +134,10 @@ export default function CorporatePage() {
             <p>행사의 목적과 분위기에 맞춰 공간 전체를 프라이빗하게 구성할 수 있습니다.</p>
             <a href="#gallery" className={styles.textLinkOnDark}>사진 전체보기 <span>↗</span></a>
           </div>
-          <div className={styles.storyCollage}>
-            <div className={styles.storyImageMain}>
-              <video
-                className={styles.storyVideo}
-                src="/videos/corporate-venue-drone.mp4"
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-label="빌라드몽 하우스 홀과 정원을 담은 드론 영상"
-              />
+            <div className={styles.storyCollage}>
+              <div className={styles.storyImageMain}>
+              <Image src="/images/corporate-house-exterior.jpg" alt="빌라드몽 하우스 홀 외관" fill style={{ objectFit: 'cover' }} />
               <span className={styles.imgTag}>하우스 홀</span>
-            </div>
-            <div className={styles.storyImageSub}>
-              <Image src="/images/hero-outdoor.jpg" alt="빌라드몽 야외 정원" fill style={{ objectFit: 'cover' }} />
-              <span className={styles.imgTag}>사계절 정원</span>
             </div>
           </div>
         </div>

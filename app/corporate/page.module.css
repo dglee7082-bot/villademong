@@ -252,14 +252,12 @@
 .storyGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; max-width: 1180px; margin: 0 auto; }
 .storyGrid p { color: rgba(255,255,255,0.78); margin: 1.25rem 0; max-width: 460px; font-weight: 500; }
 .textLinkOnDark { display: inline-flex; gap: 0.4rem; color: var(--vdm-coral); font-weight: 800; font-size: 0.9rem; }
-.storyCollage { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem; }
-.storyImageMain, .storyImageSub {
+.storyCollage { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.storyImageMain {
   position: relative; border-radius: 18px; overflow: hidden;
   border: var(--vdm-border); box-shadow: var(--vdm-shadow);
 }
 .storyImageMain { aspect-ratio: 3/4; }
-.storyImageSub { aspect-ratio: 3/4; }
-.storyVideo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .imgTag {
   position: absolute; left: 0.9rem; bottom: 0.9rem; z-index: 2;
   background: var(--vdm-mint); color: #fff;
@@ -455,7 +453,7 @@
   .galleryGrid { grid-template-columns: repeat(2, 1fr); }
   .eventCardContent b { display: none; }
   .storyCollage { grid-template-columns: 1fr 1fr; }
-  .storyImageMain, .storyImageSub { aspect-ratio: 1; }
+  .storyImageMain { aspect-ratio: 1; }
   .inquiryFormWrap { order: -1; }
   .compareCardMuted, .compareCardHighlight { transform: none; }
 }
