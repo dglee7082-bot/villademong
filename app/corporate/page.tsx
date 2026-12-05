@@ -38,7 +38,7 @@ const compare = [
 
 const includes = [
   { icon: '🍽️', title: '케이터링', price: '(1인 80,000원~)', desc: '한식·양식·뷔페 등 행사 성격에 맞춘 메뉴 구성' },
-  { icon: '🎤', title: '음향·조명·빔', desc: '발표, 시상식, 공연까지 가능한 AV 인프라' },
+  { icon: '🎤', title: '판교·양재 IC에서 15분', desc: '경기도 성남시 분당구 석운로 181' },
   { icon: '🌸', title: '옵션 추가 가능', desc: '플로럴·촬영 등 맞춤 구성' },
   { icon: '🅿️', title: '전용 주차장', desc: '무료 주차 130대 가능' },
 ]
